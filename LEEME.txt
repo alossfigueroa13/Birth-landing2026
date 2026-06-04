@@ -1,0 +1,1 @@
+Para que todos los botones funcionen: 1) descomprime este ZIP, 2) deja ABRE-ESTE-ARCHIVO.html junto a la carpeta _next, 3) abre ABRE-ESTE-ARCHIVO.html. No abras el HTML desde adentro del ZIP sin descomprimir.
